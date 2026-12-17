@@ -140,10 +140,13 @@ Flex toiminnolla voidaan määrittää elementtien asettelua ruudulla. Tässä k
 En itse käytä vscodea, vaan käytän edelleen JetBrains WebStormia. Siinä on käsittääkseni jo valmiiksirakennettu tuki Tailwindin käyttämiseen. Mutta tutkielmieni mukaan seuraavista lisäosista voisi olla hyötyä vscoden käyttäjille:
 
 _Tailwind CSS IntelliSense_
+
 IntelliSense auttaa käyttäjiä muun muassa tarjoamalla automaattisesti sopivia luokkia, automaatti täyttää yleisiä koodeja ja huomauttamalla virheistä koodia kirjoittaessa.
 
 _Prettier_
+
 Muotoilee koodia yhtenäiseen muotoon, missä sitä on helpompi lukea. Esimerkiksi rivittämällä pitkät koodipätkät niin ett ne näkyvät helpommin ruudulla.
 
 _ESLint_
+
 ESLint muistuttaa IntelliSenseä toiminnoillaan, sillä sen tehtävä on huomauttaa koodivirheistä ja ylläpitää koodin laatua.
