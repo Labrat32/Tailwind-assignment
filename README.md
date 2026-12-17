@@ -26,7 +26,7 @@ Seuraavaksi asennamme itse Tailwindin ja sen Vite-lisäosan.
 
 Seuraavaksi avaamme projektistamme tiedoston "vite.config.js". Siellä muokkaamme olemassa olevaa koodia niin, että siellä lukee nyt:
 
-`import { defineConfig } from 'vite'
+import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
@@ -35,7 +35,7 @@ plugins: [
 react(),
 tailwindcss(),
 ],
-})`
+})
 
 ## Vaihe 5: 
 
@@ -55,7 +55,7 @@ Nyt localhost sivun kautta pitäisi löytää toimiva sivusto, jolla näkyy kaik
 
 Halutessaan voi testata toimivuutta sammuttamalla palvelimen painamalla terminaalissa "ctrl ja C" ja muokkaamalla "App.jsx" tiedoston "App" funktion näyttämään seuraavalta:
 
-`````function App() {
+function App() {
 return (
 <div className="min-h-screen bg-gray-900 flex items-center justify-center">
 <h1 className="text-4xl font-bold text-blue-400">
@@ -63,6 +63,6 @@ Tailwind toimii!
 </h1>
 </div>
 )
-}`````
+}
 
 Muokkaa koodi ja käynnistää palvelin uudestaan (katso vaihe 6). Avaa localhost ja nää miten sivun tulisi sanoa suurella sinisellä tekstillä "Tailwind toimii!"
