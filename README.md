@@ -1,19 +1,15 @@
-# React + Vite
+# Tailwind CSS ohjeistus käyttöönottoon.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+_(Huom. monet asiat voivat olla väärässä, ja sillä viime koodaamisesta on paljon aikaa, monet vanhat asiat mitkä tiesin on nyt vanhentuneita. Ohjeet tehty nykyisellä ymmärryksellä ja internetin/AI:n tiedoilla.)_
 
-Currently, two official plugins are available:
+## Vaihe 1:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Luodaan uusi React projekti Viten avulla. Aukinaisessa koodi projektissa terminaaliin syötetään seuraava koodi:
 
-## React Compiler
+`npm create vite@latest my-project -- --template react`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Vaihe 2:
 
-## Expanding the ESLint configuration
-
-<<<<<<< HEAD
 Siirrymme projektin kansioon ja asennamme sinne tarvittavat riippuvuudet seuraavilla koodeilla:
 
 `cd my-project
