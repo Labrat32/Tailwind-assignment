@@ -1,16 +1,19 @@
-# Tailwind CSS ohjeistus käyttöönottoon.
+# React + Vite
 
-_(Huom. monet asiat voivat olla väärässä, ja sillä viime koodaamisesta on paljon aikaa, monet vanhat asiat mitkä tiesin on nyt vanhentuneita. Ohjeet tehty nykyisellä ymmärryksellä ja internetin/AI:n tiedoilla.)_
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+Currently, two official plugins are available:
 
-## Vaihe 1:
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-Luodaan uusi React projekti Viten avulla. Aukinaisessa koodi projektissa terminaaliin syötetään seuraava koodi:
+## React Compiler
 
-`npm create vite@latest my-project -- --template react`
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Vaihe 2:
+## Expanding the ESLint configuration
 
+<<<<<<< HEAD
 Siirrymme projektin kansioon ja asennamme sinne tarvittavat riippuvuudet seuraavilla koodeilla:
 
 `cd my-project
@@ -26,7 +29,7 @@ Seuraavaksi asennamme itse Tailwindin ja sen Vite-lisäosan.
 
 Seuraavaksi avaamme projektistamme tiedoston "vite.config.js". Siellä muokkaamme olemassa olevaa koodia niin, että siellä lukee nyt:
 
-import { defineConfig } from 'vite'
+`import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
@@ -35,7 +38,7 @@ plugins: [
 react(),
 tailwindcss(),
 ],
-})
+})`
 
 ## Vaihe 5: 
 
@@ -55,7 +58,7 @@ Nyt localhost sivun kautta pitäisi löytää toimiva sivusto, jolla näkyy kaik
 
 Halutessaan voi testata toimivuutta sammuttamalla palvelimen painamalla terminaalissa "ctrl ja C" ja muokkaamalla "App.jsx" tiedoston "App" funktion näyttämään seuraavalta:
 
-function App() {
+`function App() {
 return (
 <div className="min-h-screen bg-gray-900 flex items-center justify-center">
 <h1 className="text-4xl font-bold text-blue-400">
@@ -63,6 +66,6 @@ Tailwind toimii!
 </h1>
 </div>
 )
-}
+}`
 
 Muokkaa koodi ja käynnistää palvelin uudestaan (katso vaihe 6). Avaa localhost ja nää miten sivun tulisi sanoa suurella sinisellä tekstillä "Tailwind toimii!"
